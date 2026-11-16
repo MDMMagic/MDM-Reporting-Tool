@@ -9,8 +9,6 @@ renders a polished, branded, self-contained HTML report — with an optional PDF
 
 <img src="https://raw.githubusercontent.com/wiki/MDMMagic/MDM-Reporting-Tool/images/01-mdm-selection.png" alt="Choose your MDM" width="760">
 
-</div>
-
 ---
 
 Instead of clicking through each console to piece together a configuration snapshot, you pick a
@@ -60,7 +58,7 @@ document. Logo, colour theme, title and footer are yours.
 | **Export formats** | HTML, HTML + PDF, HTML + DOCX |
 | **Security compliance** | Fleet-wide FileVault, Gatekeeper, SIP, firewall and other security settings, XProtect definitions compared with Apple's latest releases, and login banner / password hint checks |
 | **Security audit** | Jamf Compliance Benchmarks checked against the mSCP baselines your instance actually uses |
-| **App version check** | Installed app versions across your Macs compared with the latest on Homebrew, optionally limited to Macs with recent inventory |
+| **App version check** | Installed app versions across your Macs compared with the latest on Homebrew, optionally limited to Macs with recent inventory. Apps that update themselves are marked *Auto-updating* rather than outdated |
 | **Scheduled agents** | Unattended runs delivered by email, Slack, Teams, or HTTP upload |
 | **Report diffing** | Compare two saved reports and see exactly what changed |
 | **Credential safety** | Everything sensitive lives in the macOS Keychain, with saved server profiles for Jamf Pro, Intune and Iru |
@@ -77,8 +75,9 @@ For Jamf Pro, two optional steps come after Sections: **Check Application Versio
 Extras** (the security audit).
 
 The connection is tested before anything else happens, so a bad URL or an expired secret surfaces at
-step 2 rather than halfway through a run. Every section is opt-in. Reports are timestamped rather
-than overwritten, which is what makes diffing two of them useful.
+step 2 rather than halfway through a run. Every section is opt-in. Reports are saved to your Desktop
+by default (change the folder in Preferences) and timestamped rather than overwritten, for example
+`JamfReport-20261022_183456.html`, which is what makes diffing two of them useful.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/MDMMagic/MDM-Reporting-Tool/images/07-jamf-sections.png" alt="Select report sections" width="49%">
